@@ -1,88 +1,39 @@
-* {
+body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-body {
-  display: flex;
+#main-heading {
+  text-align: center;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 10px;
+  row-gap: 10px;
+  margin-top: 10px;
   justify-content: center;
   align-items: center;
-  height: 100vh;
-  background-color: black;
 }
-.container {
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: center;
-  width: 60%;
-  height: 100vh;
-  background-color: rgb(32, 21, 21);
-  gap: 20px;
+#todo-input,
+#todo-date {
+  font-size: 15px;
+  padding: 10px 5px;
+  border-radius: 5px;
 }
-h1 {
+#btn-add {
+  background-color: green;
   color: white;
-  text-align: center;
-  padding-top: 20px;
-}
-#input-btn {
-  width: 70%;
-  height: auto;
-  display: flex;
-  justify-content: space-evenly;
-  /* border: 2px solid red; */
-}
-#input {
-  width: 60%;
-  height: 40px;
-  border-radius: 10px;
   border: none;
-  padding-left: 10px;
-  font-size: 1.2rem;
-  outline: none;
-  border-style: none;
+  border-radius: 5px;
+  padding: 10px 0px;
+  cursor: pointer;
 }
-#btn {
-  width: 150px;
-  height: 40px;
-  border-radius: 10px;
-  font-size: 1.2rem;
-  background-color: rgb(214, 214, 7);
+.btn-delete {
+  background-color: red;
+  color: white;
   border: none;
-  font-weight: bold;
-}
-/* styling the todo_list  */
-#todo_list {
-  width: 70%;
-  height: auto;
-  /* border: 2px solid red; */
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding-bottom: 20px;
-  overflow-y: auto;
-  & #list1 {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    align-items: start;
-    color: white;
-    list-style-type: none;
-    gap: 10px;
-    & li {
-      font-size: 1.2rem;
-      margin-left: 70px;
-    }
-    & button {
-      width: 70px;
-      height: 40px;
-      font-size: 1.1rem;
-      border-radius: 10px;
-      background-color: rgb(214, 7, 7);
-      color: white;
-      border: none;
-      margin-left: 200px;
-    }
-  }
+  border-radius: 5px;
+  padding: 10px 0px;
+  cursor: pointer;
 }

@@ -9,30 +9,17 @@
 </head>
 
 <body>
-    <div class="container">
-        <h1 id="heading">TODO LISTS</h1>
-
-        <section id="input-btn">
-            <input type="text" id="input" placeholder="Add a new todo">
-            <button id="btn">Add Todo</button>
-        </section>
-        <div id="todo_list">
-            <ul id="list1">
-                <li>Apple
-                    <button> Delete</button>
-                </li>
-                <li>Apple
-                    <button> Delete</button>
-                </li>
-                <li>Apple
-                    <button> Delete</button>
-                </li>
-
-
-
-            </ul>
-        </div>
+    <h1 id="main-heading">Todo App</h1>
+    <div class="grid-container">
+        <input id="todo-input" type="text" placeholder="Enter Todo here" required>
+        <input type="date" id="todo-date" required>
+        <button id="btn-add">Add</button>
     </div>
+
+    <div class="todo-container grid-container"></div>
+
+    <!-- <p id="todo-items"></p> -->
+
 
     <script src="script.js"></script>
 </body>
